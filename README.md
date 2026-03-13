@@ -73,7 +73,7 @@ https://www.amazon.in/dp/B0D1KGF89S
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Stats (Only From Public Repo)
 
 ![Udhaya's GitHub stats](https://github-readme-stats.vercel.app/api?username=maskmasteruk&show_icons=true&theme=tokyonight)
 
